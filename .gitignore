@@ -1,2 +1,4 @@
 lead_qualification_agent
 .env
+
+agent/__pycache__
