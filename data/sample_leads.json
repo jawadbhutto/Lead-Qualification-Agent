@@ -1,0 +1,62 @@
+[
+  {
+    "label": "real_estate",
+    "enquiry": "Hi, we run a real estate agency in Dubai. We are missing many buyer leads because our team responds late on WhatsApp and calls. We want an AI system that can reply quickly, qualify leads, and book appointments. We are looking to start within the next month."
+  },
+  {
+    "label": "home_services",
+    "enquiry": "We run a plumbing and HVAC contractor business in Karachi. My name is Ahmed Raza. We get a lot of missed calls after hours and lose jobs to competitors. We'd like a voice agent that can answer calls and book service appointments. Budget is around $500 per month. We want this live within the next month."
+  },
+  {
+    "label": "saas_product",
+    "enquiry": "Hi, I'm the founder of a small SaaS product for gym management. We have about 200 users and our support team is overwhelmed answering the same onboarding questions over and over. We're looking for a RAG chatbot that can answer questions from our documentation. We currently use Intercom for support tickets."
+  },
+  {
+    "label": "ecommerce",
+    "enquiry": "We run an online store selling skincare products on Shopify. Customers keep messaging on Instagram and WhatsApp asking about order status and we can't keep up manually. We want automation to handle order status and basic FAQs. Not sure about budget yet, need to check with my partner."
+  },
+  {
+    "label": "healthcare",
+    "enquiry": "This is Dr. Sana from a dental clinic in Lahore. We are struggling with a lot of no-shows because patients forget appointments and we call them manually. We want an AI system to send reminders and reschedule patients automatically. We have about 40 patients per week."
+  },
+  {
+    "label": "vague_missing_info",
+    "enquiry": "Hi, I saw your page online. Can you help us with AI stuff for our business? Not sure exactly what we need yet."
+  },
+  {
+    "label": "no_budget",
+    "enquiry": "We are a small logistics company with a fleet of delivery vans. Drivers keep calling dispatch manually for route updates, which slows everything down. We would like a workflow automation system to handle this, but honestly we don't have a defined budget right now, just exploring options."
+  },
+  {
+    "label": "urgent_timeline",
+    "enquiry": "URGENT - we run a hotel in Doha and our booking system just failed. We are losing reservations right now because our team cannot respond to WhatsApp fast enough. We need an AI WhatsApp automation system live ASAP, ideally this week. Budget is flexible, up to $3000."
+  },
+  {
+    "label": "multiple_requirement",
+    "enquiry": "We're a fintech startup based in Riyadh, about 15 employees. We need a CRM automation to manage our sales pipeline, a dashboard for reporting to investors, and a chatbot for customer support on our website. We use HubSpot currently. Looking to start next quarter, budget around $8,000."
+  },
+  {
+    "label": "poor_fit",
+    "enquiry": "hey do u guys sell laptops"
+  },
+  {
+    "label": "poor_fit_2",
+    "enquiry": "asdkjaskjd 12345 !!!! xxxxx"
+  },
+  {
+    "label": "education",
+    "enquiry": "We run an online tutoring academy with about 300 students. Parents constantly message us on WhatsApp asking about schedules and we can't respond fast enough at night. We'd like an AI assistant to answer common questions and route urgent issues to a human. Our budget is limited, maybe $200 a month."
+  },
+  {
+    "label": "legal_firm",
+    "enquiry": "I'm a partner at a law firm in London. We get a lot of initial consultation requests through our website contact form but no one follows up quickly, so we lose potential clients. We're interested in some kind of automation to qualify these leads and schedule consultation calls. Not sure about timeline yet."
+  },
+  {
+    "label": "custom_software",
+    "enquiry": "We are at TechNova Group, a manufacturing business in Toronto. We need a fully custom system built to integrate our inventory software with our supplier's ordering platform - nothing off the shelf really fits. My name is James Carter. Budget is around $15,000 and we'd like to start within 2 months."
+  },
+  {
+    "label": "short_input",
+    "enquiry": "need help"
+  }
+]
