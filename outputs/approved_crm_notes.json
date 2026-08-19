@@ -2,26 +2,75 @@
   {
     "lead_name": "Ahmed Raza",
     "company": null,
-    "industry": "Plumbing and HVAC",
+    "industry": "Plumbing and HVAC contractor",
     "location": "Karachi",
-    "requirement": "Voice agent to answer calls and book service appointments",
+    "requirement": "voice agent that can answer calls and book service appointments",
     "service_needed": "AI Voice Agent",
     "urgency": null,
     "budget_available": "$500 per month",
     "missing_information": [
-      "company name",
-      "current tools or platforms used",
-      "required integrations (e.g., CRM, calendar)",
-      "expected call/lead volume",
-      "number of users or team size",
-      "decision-maker contact details",
-      "detailed technical requirements",
-      "preferred voice platform or provider",
-      "compliance or security requirements"
+      "company",
+      "current tools",
+      "integrations",
+      "lead volume",
+      "number of users/team size",
+      "decision-maker details",
+      "technical requirements"
     ],
     "lead_score": 90,
     "lead_quality": "Good Fit",
     "recommended_next_action": "Ask for missing details",
-    "crm_note": "{\"summary\":\"Ahmed Raza, a lead in the Plumbing and HVAC sector in Karachi, seeks an AI Voice Agent to handle inbound calls and schedule service appointments within a month, with a budget of $500 per month.\",\"business_problem\":\"The client needs an automated voice solution to answer calls and book service appointments, reducing manual handling and improving response time.\",\"possible_solution\":\"Deploy our AI Voice Agent platform, configured to manage call routing, appointment booking, and integration with the client’s existing systems.\",\"missing_information\":[\"company name\",\"current tools or platforms used\",\"required integrations (e.g., CRM, calendar)\",\"expected call/lead volume\",\"number of users or team size\",\"decision-maker contact details\",\"detailed technical requirements\",\"preferred voice platform or provider\",\"compliance or security requirements\"],\"recommended_next_step\":\"Contact Ahmed Raza to gather the missing details (company name, current tools, integrations, call volume, team size, decision‑maker contacts, technical requirements, preferred voice platform, and compliance needs) and confirm implementation timeline.\"}"
+    "crm_note": "Potential Plumbing and HVAC contractor automation lead. They need an AI voice agent to manage inbound calls and improve response times. Missing company, current tools, integrations, lead volume, team size, decision-maker details, technical requirements. Recommended next step: schedule a discovery call to gather the missing details."
+  },
+  {
+    "lead_name": "Ahmed Raza",
+    "company": null,
+    "industry": "Plumbing and HVAC contractor",
+    "location": "Karachi",
+    "requirement": "voice agent that can answer calls and book service appointments",
+    "service_needed": "AI Voice Agent",
+    "urgency": null,
+    "budget_available": "$500 per month",
+    "missing_information": [
+      "company",
+      "current tools",
+      "integrations",
+      "lead volume",
+      "number of users/team size",
+      "decision-maker details",
+      "technical requirements"
+    ],
+    "lead_score": 90,
+    "lead_quality": "Good Fit",
+    "recommended_next_action": "Ask for missing details",
+    "crm_note": "Potential Plumbing and HVAC contractor automation lead. They need an AI voice agent to manage inbound calls and improve response times. Missing company, current tools, integrations, lead volume, team size, decision-maker details, technical requirements. Recommended next step: schedule a discovery call to gather the missing details."
+  },
+  {
+    "lead_name": null,
+    "company": null,
+    "industry": "skincare",
+    "location": null,
+    "requirement": "Automation to handle order status inquiries and basic FAQs",
+    "service_needed": "WhatsApp Automation, RAG Chatbot",
+    "urgency": null,
+    "budget_available": null,
+    "missing_information": [
+      "budget",
+      "company",
+      "lead_name",
+      "location",
+      "timeline",
+      "current tools",
+      "integrations",
+      "lead volume",
+      "number of users",
+      "team size",
+      "decision-maker details",
+      "technical requirements"
+    ],
+    "lead_score": 70,
+    "lead_quality": "Good Fit",
+    "recommended_next_action": "Ask for missing details",
+    "crm_note": "Potential skincare automation lead. They need automation to handle order status inquiries and basic FAQs via WhatsApp and a RAG chatbot. Missing budget, timeline, and decision-maker details. Recommended next step: schedule a discovery call."
   }
 ]
