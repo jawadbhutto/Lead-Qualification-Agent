@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "lead_name": "Ahmed Raza",
+    "company": null,
+    "industry": "Plumbing and HVAC",
+    "location": "Karachi",
+    "requirement": "Voice agent to answer calls and book service appointments",
+    "service_needed": "AI Voice Agent",
+    "urgency": null,
+    "budget_available": "$500 per month",
+    "missing_information": [
+      "company name",
+      "current tools or platforms used",
+      "required integrations (e.g., CRM, calendar)",
+      "expected call/lead volume",
+      "number of users or team size",
+      "decision-maker contact details",
+      "detailed technical requirements",
+      "preferred voice platform or provider",
+      "compliance or security requirements"
+    ],
+    "lead_score": 90,
+    "lead_quality": "Good Fit",
+    "recommended_next_action": "Ask for missing details",
+    "crm_note": "{\"summary\":\"Ahmed Raza, a lead in the Plumbing and HVAC sector in Karachi, seeks an AI Voice Agent to handle inbound calls and schedule service appointments within a month, with a budget of $500 per month.\",\"business_problem\":\"The client needs an automated voice solution to answer calls and book service appointments, reducing manual handling and improving response time.\",\"possible_solution\":\"Deploy our AI Voice Agent platform, configured to manage call routing, appointment booking, and integration with the client’s existing systems.\",\"missing_information\":[\"company name\",\"current tools or platforms used\",\"required integrations (e.g., CRM, calendar)\",\"expected call/lead volume\",\"number of users or team size\",\"decision-maker contact details\",\"detailed technical requirements\",\"preferred voice platform or provider\",\"compliance or security requirements\"],\"recommended_next_step\":\"Contact Ahmed Raza to gather the missing details (company name, current tools, integrations, call volume, team size, decision‑maker contacts, technical requirements, preferred voice platform, and compliance needs) and confirm implementation timeline.\"}"
+  }
+]
