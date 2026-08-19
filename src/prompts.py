@@ -70,20 +70,48 @@ Quality:
 """
 
 CRM_PROMPT = """
-Create a CRM-style summary note using only the provided information.
-Include: lead summary, business problem, possible solution, missing information,
-and recommended next step. Keep it concise and professional.
+Create exactly ONE concise CRM note for the lead.
+
+The CRM note MUST follow this structure:
+
+Potential <industry> automation lead. They need <business problem / requested solution>.
+Missing <important missing information>. Recommended next step: <next action>.
+
+Rules:
+- Return ONLY the CRM note.
+- Do not use headings.
+- Do not use bullet points.
+- Do not use JSON inside the text.
+- Do not add explanations.
+- Do not invent any missing information.
+- Use the actual industry from the lead details.
+- Mention the actual business problem and requested services.
+- Mention only the important missing information.
+- Convert the next action into natural CRM language.
+- Keep it concise: preferably 2-3 sentences.
+- End with a period.
+- Do NOT mention the score unless explicitly useful.
+- Do NOT mention "lead name" or "company name" as missing unless they are genuinely important for the next step.
+
+Example style:
+
+Potential real estate automation lead. They need faster WhatsApp/call response, lead qualification, and appointment booking. Missing budget, CRM details, and lead volume. Recommended next step: discovery call.
 
 Lead details:
 {details}
+
 Services:
 {services}
+
 Missing information:
 {missing_information}
+
 Score:
 {score}
+
 Quality:
 {quality}
+
 Next action:
 {next_action}
 """

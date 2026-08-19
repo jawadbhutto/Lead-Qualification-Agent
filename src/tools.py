@@ -75,11 +75,7 @@ class NextAction(BaseModel):
 class CRMNote(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
-    summary: str
-    business_problem: str
-    possible_solution: str
-    missing_information: list[str] = Field(default_factory=list)
-    recommended_next_step: str
+    crm_note: str
 
 
 class ScoreResult(BaseModel):
@@ -270,15 +266,20 @@ def create_mock_crm_note(
     quality: str,
     next_action: str,
 ) -> dict:
-    """Create a concise CRM-style note from the qualified lead information."""
-    result = _groq_json(CRMNote, CRM_PROMPT.format(
+    """Create one concise CRM-style note in the required format."""
+
+    result = _groq_json(
+        CRMNote,
+        CRM_PROMPT.format(
             details=details,
             services=service_types,
             missing_information=missing_information,
             score=score,
             quality=quality,
             next_action=next_action,
-        ))
+        ),
+    )
+
     return result.model_dump()
 
 
